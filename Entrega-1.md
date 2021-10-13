@@ -1,5 +1,5 @@
 ## Diagrama de casos de uso
-![](https://github.com/Asta1986/TTIP-Grupo5-Docs/blob/main/Diagrams/casosDeUsoE1.png)
+![](https://github.com/Asta1986/TTIP-Grupo5-Docs/blob/main/Diagrams/casosDeUsoE1.jpg)
 ## Detalle de casos de uso
 ### Alta de Brokers
 1. El usuario puede dar de alta un broker de impuestos
