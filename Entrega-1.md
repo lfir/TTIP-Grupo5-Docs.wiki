@@ -18,3 +18,6 @@ Permite visualizar, editar cualquier impuesto.
 
 ### Ver Rates disponibles.
 1. En la sección Referencia rápida de la página principal ve una tabla con información de los Rates o tasas disponibles.
+
+### Visualizar el sitio en el lenguaje deseado
+1. El usuario puede cambiar el lenguaje de visualizacion y mantenerlo mientra navegue el sitio
