@@ -1,0 +1,1 @@
+![](https://github.com/Asta1986/TTIP-Grupo5-Docs/blob/main/Diagrams/wiki-TTIPArchitectureDiagram.png)
