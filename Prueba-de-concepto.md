@@ -2,17 +2,17 @@
 ![](https://github.com/Asta1986/TTIP-Grupo5-Docs/blob/main/Diagrams/wiki-TTIPPoCUseCases.png)
 ## Detalle de casos de uso
 ### Registro
-1. El usuario hace click en el botón Regístrese.
-2. Completa sus datos y hace click en el botón Enviar.
+1. El usuario ingresa a la sección Regístrese.
+2. Completa sus datos y los envía.
 
 ### Iniciar sesión
 1. El usuario completa su dirección de correo electrónico y contraseña.
-2. Luego hace click en el botón Enviar. 
+2. Luego envía los datos. 
 
 ### Calcular impuestos sobre compra en el exterior
 1. El usuario inicia sesión.
-2. Hace click en el icono de la calculadora de impuestos a las compras en el exterior.
-3. Ingresa un monto y apartado de la compra y selecciona Enviar.
+2. Accede a la calculadora de impuestos a las compras en el exterior.
+3. Ingresa un monto y apartado de la compra y selecciona enviar los datos.
 
 ### Ver impuestos disponibles.
 1. El usuario inicia sesión.
