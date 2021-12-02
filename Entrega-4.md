@@ -10,3 +10,11 @@
 2. Entre las calculadoras disponibles para él puede elegir una y copiarla a su cuenta.
 3. Puede modificar la copia.
 
+### Editar perfil de usuario
+1. El usuario inicia sesión, luego ingresa a la sección Perfil.
+2. Puede modificar su correo electrónico, nombre, provincia, condición de responsable inscripto y/o ganancias.
+
+### Ver calculadoras de usuario
+1. El usuario inicia sesión.
+2. Selecciona al creador de alguna calculadora pública.
+3. Puede ver las otras calculadoras públicas del usuario seleccionado.
