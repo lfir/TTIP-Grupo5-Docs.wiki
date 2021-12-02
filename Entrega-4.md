@@ -1,5 +1,5 @@
 ## Diagrama de casos de uso
-![]()
+![](https://github.com/Asta1986/TTIP-Grupo5-Docs/blob/main/Diagrams/wiki-TTIPEntrega4UseCases.png)
 ## Detalle de casos de uso
 ### Buscar calculadora
 1. El usuario inicia sesión, luego ingresa a la sección Calculadoras.
